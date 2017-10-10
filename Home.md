@@ -1,4 +1,5 @@
-# Welcome, got somethin' that might interest ya..
+# Welcome !
+Got somethin' that might interest ya..
 
 * Command usage
 * Settings
