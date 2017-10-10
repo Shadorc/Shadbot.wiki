@@ -1,4 +1,4 @@
-Documentation
+# Documentation
 
 [arg] : Optional argument
-<arg> : Required argument
+<br>\<arg\> : Required argument
