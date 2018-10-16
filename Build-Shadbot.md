@@ -1,11 +1,9 @@
-# Compilation
-Shadbot is built using **Maven**, for more information on how to use it and compile it, see:
-<br>https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
-
-***
+# Discord
+First of all, if you want to create a Discord Bot, follow this link : 
+<br>https://discordapp.com/developers/docs/intro
 
 # API Keys
-You will need a file named **api_keys.properties** which contains all the API Keys like this : 
+To use Shadbot, you will need a file named **api_keys.properties** which contains all the API Keys like this : 
 > GIPHY_API_KEY=${giphy.key}
 <br>DTC_API_KEY=${dtc.key}
 <br>DISCORD_TOKEN=${discord.token}
@@ -27,3 +25,9 @@ You will need a file named **api_keys.properties** which contains all the API Ke
 
 # Configuration
 You can also customize Shadbot by modifying the values inside _/Shadbot/src/main/resources/project.properties_
+
+***
+
+# Compilation
+Shadbot is built using **Maven**, for more information on how to use it and compile it, see:
+<br>https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
