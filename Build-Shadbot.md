@@ -1,6 +1,6 @@
 # Discord
 First of all, if you want to create a Discord Bot, I suggest you to look at the [Discord documentation](https://discordapp.com/developers/docs/intro).
-<br>You can also join the [Discord API server](https://discord.gg/discord-api)
+<br>You can also join the [Discord API server](https://discord.gg/discord-api).
 
 # API Keys
 To use Shadbot, you will need a file named **credentials.properties** which contains all the API Keys like this : 
