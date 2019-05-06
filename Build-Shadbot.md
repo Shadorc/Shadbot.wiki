@@ -1,12 +1,13 @@
 # Discord
-First of all, if you want to create a Discord Bot, I suggest you to look at the [Discord documentation](https://discordapp.com/developers/docs/intro).
-<br>You can also join the [Discord API server](https://discord.gg/discord-api).
+First of all, if you want to create a Discord Bot, I suggest you to take a look at the [Discord documentation](https://discordapp.com/developers/docs/intro).
+<br>You can also join the [Discord API server](https://discord.gg/discord-api) for more help.
+<br>This bot is built using the Discord4J API, its server can be found [here](https://discord.gg/NxGAeCY). 
 
 # API Keys
 To use Shadbot, you will need a file named **credentials.properties** which contains all the API Keys like this : 
-> GIPHY_API_KEY=...
+> DISCORD_TOKEN=...
+<br>GIPHY_API_KEY=...
 <br>DTC_API_KEY=...
-<br>DISCORD_TOKEN=...
 <br>STEAM_API_KEY=...
 <br>OPENWEATHERMAP_API_KEY=...
 <br>DEVIANTART_CLIENT_ID=...
@@ -23,13 +24,15 @@ To use Shadbot, you will need a file named **credentials.properties** which cont
 <br>WALLHAVEN_PASSWORD=...
 <br>FORTNITE_API_KEY=...
 
+The only property required for the bot to work is `DISCORD_TOKEN`, other properties are optional. 
+<br>However, if a property is not specified, the associated command/service may not work properly and will probably throw an exception.
 ***
 
 # Configuration
-You can also customize Shadbot by modifying the values inside _/Shadbot/src/main/resources/project.properties_
+You can also customize the bot by modifying the values inside **/Shadbot/src/main/resources/project.properties**
 
 ***
 
 # Compilation
-Shadbot is built using **Maven**, for more information on how to use it and compile it, see:
+This project is built using **Maven**, for more information on how to use it and compile it, see:
 <br>https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
