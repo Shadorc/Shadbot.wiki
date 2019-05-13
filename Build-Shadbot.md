@@ -1,8 +1,3 @@
-# Discord
-First of all, if you want to create a Discord Bot, I suggest you to take a look at the [Discord documentation](https://discordapp.com/developers/docs/intro).
-<br>You can also join the [Discord API server](https://discord.gg/discord-api) for more help.
-<br>This bot is built using the Discord4J API, its server can be found [here](https://discord.gg/NxGAeCY). 
-
 # API Keys
 To use Shadbot, you will need a file named **credentials.properties** which contains all the API Keys like this : 
 > DISCORD_TOKEN=...
@@ -30,9 +25,3 @@ The only property required for the bot to work is `DISCORD_TOKEN`, other propert
 
 # Configuration
 You can also customize the bot by modifying the values inside **/Shadbot/src/main/resources/project.properties**
-
-***
-
-# Compilation
-This project is built using **Maven**, for more information on how to use it and compile it, see:
-<br>https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
