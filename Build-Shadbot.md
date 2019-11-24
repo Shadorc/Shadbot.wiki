@@ -22,5 +22,8 @@ The only property required for the bot to work is `DISCORD_TOKEN`, other propert
 <br>However, if a property is not specified, the associated command/service may not work properly and will probably throw an exception.
 ***
 
+# Database
+Shadbot uses **MongoDB** to store data. In order to run the bot, you will need to install MongoDB. You can get more information here: https://docs.mongodb.com/manual/installation/#mongodb-community-edition-installation-tutorials
+
 # Configuration
-You can also customize the bot by modifying the values inside **/Shadbot/src/main/resources/project.properties**
+You can also customize the bot by modifying the values inside this file: https://github.com/Shadorc/Shadbot/blob/master/src/main/resources/project.properties
