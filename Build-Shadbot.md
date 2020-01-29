@@ -17,6 +17,7 @@ To use Shadbot, you will need a file named **credentials.properties** which cont
 <br>OPENWEATHERMAP_API_KEY=...
 <br>STEAM_API_KEY=...
 <br>WALLHAVEN_API_KEY=...
+<br>SENTRY_DSN=...
 
 The only credential required for the bot to work is `DISCORD_TOKEN`, other credentials are optional. 
 <br>However, if a credential is not specified, the associated command/service may not work properly and will probably throw an exception.
@@ -26,7 +27,7 @@ Shadbot uses **MongoDB** to store data. In order to run the bot, you will need t
 
 # Sentry
 To report bugs, Shadbot is using [Sentry](https://sentry.io/welcome/).
-To configure Sentry, you will need to modify the property file located in **/src/main/resources/sentry.properties**
+To configure Sentry, you will need to fill the `SENTRY_DSN` field and configure the property file located in **/src/main/resources/sentry.properties**
 
 # Configuration
 You can also customize the bot by modifying the values inside this file: https://github.com/Shadorc/Shadbot/blob/master/src/main/resources/project.properties
