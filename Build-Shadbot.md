@@ -23,10 +23,11 @@ The only credential required for the bot to work is `DISCORD_TOKEN`, other crede
 <br>However, if a credential is not specified, the associated command/service may not work properly and will probably throw an exception.
 
 # Database
-Shadbot uses **MongoDB** to store data. In order to run the bot, you will need to install MongoDB. You can get more information here: https://docs.mongodb.com/manual/installation/#mongodb-community-edition-installation-tutorials
+Shadbot uses **MongoDB** to store data.  
+In order to run the bot, you will need to [install](https://docs.mongodb.com/manual/administration/install-community/) MongoDB Community Edition.
 
 # Sentry
-To report bugs, Shadbot is using [Sentry](https://sentry.io/welcome/).
+To report bugs, Shadbot is using [Sentry](https://sentry.io/welcome/).  
 To configure Sentry, you will need to fill the `SENTRY_DSN` field and configure the property file located in **/src/main/resources/sentry.properties**
 
 # Configuration
