@@ -17,8 +17,8 @@
 |                | gif              | Search for a gif from Giphy                  |
 |                | image            | Search for an image from DeviantArt          |
 |                | wallpaper        | Search for a wallpaper from Wallhaven        |
-|                | suicide_girls    | Show a random SuicideGirls image             |
-|                | rule34           | Search for rule34 image                      |
+|                | suicide_girls    | Show a random SuicideGirls image (**NSFW**)  |
+|                | rule34           | Search for rule34 image (**NSFW**)           |
 | **Games**      |                  |                                              |
 |                | rps              | Rock-paper-scissors game                     |
 |                | hangman          | Hangman game                                 |
