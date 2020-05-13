@@ -1,4 +1,4 @@
-| _**Category**_ | _**Command name**_ | -**Command description**_                    | _**Example**_                                               |
+| _**Category**_ | _**Command name**_ | _**Command description**_                    | _**Example**_                                               |
 |----------------|--------------------|----------------------------------------------|-------------------------------------------------------------|
 | **Utils**      |                    |                                              |                                                             |
 |                | weather            | Show weather broadcast                       | /weather toulon,france                                      |
