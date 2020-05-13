@@ -2,11 +2,11 @@
 |----------------|------------------|----------------------------------------------|
 |                | weather          | Show weather broadcast                       |
 |                | calc             | Evaluate expression                          |
-|                | translate        | Translate texts                              |
+|                | translate        | Translate a text                             |
 |                | wiki             | Search on Wikipedia                          |
 |                | poll             | Create a poll                                |
 |                | urban            | Search on Urban Dictionary                   |
-|                | lyrics           | Search lyrics for a song                     |
+|                | lyrics           | Search lyrics                                |
 | **Fun**        |                  |                                              |
 |                | chat             | Chat with an A.I.                            |
 |                | this_day         | Show events that happened on this day        |
@@ -49,15 +49,15 @@
 | **Game Stats** |                  |                                              |
 |                | fortnite         | Show Fortnite stats                          |
 |                | diablo           | Show Diablo III stats                        |
-|                | cs               | Show Counter:Strike:GO stats                 |
+|                | cs               | Show Counter-Strike:Global Offensive stats   |
 |                | overwatch        | Show Overwatch stats                         |
 | **Info**       |                  |                                              |
-|                | ping             | Show current ping                            |
+|                | ping             | Show ping                                    |
 |                | info             | Show information                             |
 |                | user_info        | Show user information                        |
 |                | server_info      | Show server information                      |
-|                | rolelist         | Show user having a specific role             |
-|                | feedback         | Send me feedback!                            |
+|                | rolelist         | Show a list of users having a specific role  |
+|                | feedback         | Send me a feedback                           |
 |                | invite           | Show useful links & info                     |
 | **Admin**      |                  |                                              |
 |                | manage_coins     | Manage coins                                 |
@@ -65,5 +65,5 @@
 |                | kick             | Kick a user                                  |
 |                | softban          | Soft-ban a user                              |
 |                | ban              | Ban a user                                   |
-|                | iam              | Attribute role(s)                            |
+|                | iam              | Attribute role(s) by clicking on a reaction  |
 |                | setting          | Configure Shadbot                            |
