@@ -1,69 +1,70 @@
-| **Utils**      |                  |                                              |
-|----------------|------------------|----------------------------------------------|
-|                | weather          | Show weather broadcast                       |
-|                | calc             | Evaluate expression                          |
-|                | translate        | Translate a text                             |
-|                | wiki             | Search on Wikipedia                          |
-|                | poll             | Create a poll                                |
-|                | urban            | Search on Urban Dictionary                   |
-|                | lyrics           | Search lyrics                                |
-| **Fun**        |                  |                                              |
-|                | chat             | Chat with an A.I.                            |
-|                | this_day         | Show events that happened on this day        |
-|                | leet             | Leetify a text                               |
-|                | joke             | Show a random joke                           |
-|                | dtc              | Show a random quote from DansTonChat         |
-| **Image**      |                  |                                              |
-|                | gif              | Search for a gif from Giphy                  |
-|                | image            | Search for an image from DeviantArt          |
-|                | wallpaper        | Search for a wallpaper from Wallhaven        |
-|                | suicide_girls    | Show a random SuicideGirls image (**NSFW**)  |
-|                | rule34           | Search for rule34 image (**NSFW**)           |
-| **Games**      |                  |                                              |
-|                | rps              | Rock-paper-scissors game                     |
-|                | hangman          | Hangman game                                 |
-|                | trivia           | Trivia game                                  |
-|                | russian_roulette | Russian roulette game                        |
-|                | slot_machine     | Slot machine game                            |
-|                | roulette         | Roulette game                                |
-|                | blackjack        | Blackjack game                               |
-|                | dice             | Dice game                                    |
-|                | lottery          | Lottery                                      |
-| **Currency**   |                  |                                              |
-|                | coins            | Show coins for you/a user                    |
-|                | leaderboard      | Show server leaderboard                      |
-|                | transfer         | Transfer coins to a user                     |
-| **Music**      |                  |                                              |
-|                | play             | Play a music                                 |
-|                | pause            | Pause the current music                      |
-|                | stop             | Stop the current music                       |
-|                | skip             | Skip the current music                       |
-|                | repeat           | Repeat the current music/playlist            |
-|                | backward         | Going back in time for the current music     |
-|                | forward          | Moving forward in time for the current music |
-|                | volume           | Set the volume                               |
-|                | name             | Display the name of the current music        |
-|                | playlist         | Display the current playlist                 |
-|                | shuffle          | Shuffle the current playlist                 |
-|                | clear            | Clear the current playlist                   |
-| **Game Stats** |                  |                                              |
-|                | fortnite         | Show Fortnite stats                          |
-|                | diablo           | Show Diablo III stats                        |
-|                | cs               | Show Counter-Strike:Global Offensive stats   |
-|                | overwatch        | Show Overwatch stats                         |
-| **Info**       |                  |                                              |
-|                | ping             | Show ping                                    |
-|                | info             | Show information                             |
-|                | user_info        | Show user information                        |
-|                | server_info      | Show server information                      |
-|                | rolelist         | Show a list of users having a specific role  |
-|                | feedback         | Send me a feedback                           |
-|                | invite           | Show useful links & info                     |
-| **Admin**      |                  |                                              |
-|                | manage_coins     | Manage coins                                 |
-|                | prune            | Prune messages in a channel                  |
-|                | kick             | Kick a user                                  |
-|                | softban          | Soft-ban a user                              |
-|                | ban              | Ban a user                                   |
-|                | iam              | Attribute role(s) by clicking on a reaction  |
-|                | setting          | Configure Shadbot                            |
+| _**Category**_ | _**Command name**_ | -**Command description**_                    | _**Example**_                                               |
+|----------------|--------------------|----------------------------------------------|-------------------------------------------------------------|
+| **Utils**      |                    |                                              |                                                             |
+|                | weather            | Show weather broadcast                       | /weather toulon,france                                      |
+|                | calc               | Evaluate expression                          | /calc 3*sin(pi)                                             |
+|                | translate          | Translate a text                             | /translate en fr "Hello you!"                               |
+|                | wiki               | Search on Wikipedia                          | /wikipedia Einstein                                         |
+|                | poll               | Create a poll                                | /poll 2m30s "Where do we eat at noon?" "White" "53" "A dog" |
+|                | urban              | Search on Urban Dictionary                   | /urban Einstein                                             |
+|                | lyrics             | Search lyrics                                | /lyrics 21 Guns                                             |
+| **Fun**        |                    |                                              |                                                             |
+|                | chat               | Chat with an A.I.                            | /chat Hello you!                                            |
+|                | this_day           | Show events that happened on this day        | /this_day                                                   |
+|                | leet               | Leetify a text                               | /leet Hello you!                                            |
+|                | joke               | Show a random joke                           | /joke                                                       |
+|                | dtc                | Show a random quote from DansTonChat         | /dtc                                                        |
+| **Image**      |                    |                                              |                                                             |
+|                | gif                | Search for a gif from Giphy                  | /gif hi                                                     |
+|                | image              | Search for an image from DeviantArt          | /image elf                                                  |
+|                | wallpaper          | Search for a wallpaper from Wallhaven        | /wallpaper elf                                              |
+|                | suicide_girls      | Show a random SuicideGirls image (**NSFW**)  | /suicide_girls                                              |
+|                | rule34             | Search for rule34 image (**NSFW**)           | /rule_34 elf                                                |
+| **Games**      |                    |                                              |                                                             |
+|                | rps                | Rock-paper-scissors game                     | /rps rock                                                   |
+|                | hangman            | Hangman game                                 | /hangman hard                                               |
+|                | trivia             | Trivia game                                  | /trivia                                                     |
+|                | russian_roulette   | Russian roulette game                        | /russian_roulette                                           |
+|                | slot_machine       | Slot machine game                            | /slot_machine                                               |
+|                | roulette           | Roulette game                                | /roulette black 5                                           |
+|                | blackjack          | Blackjack game                               | /blackjack 100                                              |
+|                | dice               | Dice game                                    | /dice 5 100                                                 |
+|                | lottery            | Lottery                                      | /lottery 3                                                  |
+| **Currency**   |                    |                                              |                                                             |
+|                | coins              | Show coins for you/a user                    | /coins @Someone                                             |
+|                | leaderboard        | Show server leaderboard                      | /leaderboard                                                |
+|                | transfer           | Transfer coins to a user                     | /transfer 100 @Shadbot                                      |
+| **Music**      |                    |                                              |                                                             |
+|                | play               | Play a music                                 | /play E1M8                                                  |
+|                | pause              | Pause the current music                      | /pause                                                      |
+|                | stop               | Stop the current music                       | /stop                                                       |
+|                | skip               | Skip the current music                       | /skip                                                       |
+|                | repeat             | Repeat the current music/playlist            | /repeat playlist                                            |
+|                | backward           | Going back in time for the current music     | /backward 1m20s                                             |
+|                | forward            | Moving forward in time for the current music | /forward 20m1s                                              |
+|                | volume             | Set the volume                               | /volume 100                                                 |
+|                | name               | Display the name of the current music        | /name                                                       |
+|                | playlist           | Display the current playlist                 | /playlist                                                   |
+|                | shuffle            | Shuffle the current playlist                 | /shuffle                                                    |
+|                | clear              | Clear the current playlist                   | /clear                                                      |
+| **Game Stats** |                    |                                              |                                                             |
+|                | fortnite           | Show Fortnite stats                          | /fortnite pc Shadbot                                        |
+|                | diablo             | Show Diablo III stats                        | /diablo eu Shadbot#2230                                     |
+|                | cs                 | Show Counter-Strike:Global Offensive stats   | /cs Shadbot                                                 |
+|                | overwatch          | Show Overwatch stats                         | /overwatch pc Shadbot#2230                                  |
+| **Info**       |                    |                                              |                                                             |
+|                | ping               | Show ping                                    | /ping                                                       |
+|                | info               | Show information                             | /info                                                       |
+|                | user_info          | Show user information                        | /user_info @Shadbot                                         |
+|                | server_info        | Show server information                      | /server_info                                                |
+|                | rolelist           | Show a list of users having a specific role  | /role_list @SomeRole                                        |
+|                | feedback           | Send me a feedback                           | /feedback Hey, I can read this!                             |
+|                | invite             | Show useful links & info                     | /invite                                                     |
+| **Admin**      |                    |                                              |                                                             |
+|                | manage_coins       | Manage coins                                 | /manage_coins add 1500 @Shadbot                             |
+|                | prune              | Prune messages in a channel                  | /prune 5                                                    |
+|                | kick               | Kick a user                                  | /kick @Someone                                              |
+|                | softban            | Soft-ban a user                              | /softban @Someone                                           |
+|                | ban                | Ban a user                                   | /ban @Someone                                               |
+|                | iam                | Attribute role(s) by clicking on a reaction  | /iam @SomeRole "Click on the emoji to get this role!"       |
+|                | setting            | Configure Shadbot                            | /setting                                                    |
