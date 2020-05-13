@@ -1,5 +1,5 @@
 # API Keys
-In order to use Shadbot, you will need a file named  **credentials.properties** in the same directory as the `.jar`.  
+In order to use Shadbot, you will need a file named  **credentials.properties** in the same directory as the compiled `.jar`.  
 This file contains all the secrets and API keys that Shadbot may use.  
 
 The only credential required for the bot to work is `DISCORD_TOKEN`, other credentials are optional. 
