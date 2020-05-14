@@ -67,4 +67,4 @@
 |                | softban            | Soft-ban a user                                                              | /softban @Someone                                           |
 |                | ban                | Ban a user                                                                   | /ban @Someone                                               |
 |                | iam                | Attribute role(s) by clicking on a reaction                                  | /iam @SomeRole "Click on the emoji to get this role!"       |
-|                | setting            | Configure Shadbot                                                            | /setting                                                    |
+|                | setting            | [Configure](https://github.com/Shadorc/Shadbot/wiki/Settings) Shadbot        | /setting                                                    |
