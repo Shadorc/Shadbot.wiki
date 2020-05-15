@@ -9,7 +9,7 @@
 |                | urban              | Search on [Urban Dictionary](https://www.urbandictionary.com/)               | /urban Einstein                                             |
 |                | lyrics             | Search for [lyrics](https://www.musixmatch.com/)                             | /lyrics 21 Guns                                             |
 | **Fun**        |                    |                                                                              |                                                             |
-|                | chat               | Chat with an A.I.                                                            | /chat Hello you!                                            |
+|                | chat               | Chat with an [A.I.](https://www.pandorabots.com/)                                                            | /chat Hello you!                                            |
 |                | this_day           | Show events that happened [on this day](https://www.onthisday.com/)          | /this_day                                                   |
 |                | leet               | Leetify a text                                                               | /leet Hello you!                                            |
 |                | joke               | Show a random [joke](https://icanhazdadjoke.com/)                            | /joke                                                       |
