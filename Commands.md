@@ -2,7 +2,7 @@
 | -------------- | ------------------ | ---------------------------------------------------------------------------- | ----------------------------------------------------------- |
 | **Utils**      |                    |                                                                              |                                                             |
 |                | weather            | Show [weather](https://openweathermap.org/) broadcast                        | /weather toulon,france                                      |
-|                | calc               | Evaluate expression                                                          | /calc 3\*sin(pi)                                            |
+|                | calc               | Evaluate an expression                                                          | /calc 3\*sin(pi)                                            |
 |                | translate          | [Translate](https://translate.google.com) a text                             | /translate en fr "Hello you!"                               |
 |                | wiki               | Search on [Wikipedia](https://wikipedia.org)                                 | /wikipedia Einstein                                         |
 |                | poll               | Create a poll                                                                | /poll 2m30s "Where do we eat at noon?" "White" "53" "A dog" |
