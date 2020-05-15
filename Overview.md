@@ -6,8 +6,8 @@
 
 
 ### 🎧 Listen to music
-Youtube, Soundcloud, stream, no limit!
-### ⚙️ Fully customizable ([How to ](https://github.com/Shadorc/Shadbot/wiki/Settings))
+YouTube, SoundCloud, Bandcamp, Vimeo, Twitch stream, and more!
+### ⚙️ Fully customizable ([How to](https://github.com/Shadorc/Shadbot/wiki/Settings))
 Blacklisted commands, allowed channels, custom prefix, default volume
 ### 🎲 Play games and win coins
 Blackjack, Roulette, Russian Roulette, Dice, Rock-paper-scissors, Hangman, Trivia, Lottery
