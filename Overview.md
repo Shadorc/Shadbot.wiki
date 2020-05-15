@@ -1,4 +1,4 @@
-## The goal of *Shadbot* is to bring to your Discord server a list of useful and fun commands while keeping it simple.
+## The goal of *Shadbot* is to bring into your Discord server a list of useful and fun commands while keeping it simple.
 
 - [Support Server](https://discord.gg/CKnV4ff)
 - Uptime: 24/7
