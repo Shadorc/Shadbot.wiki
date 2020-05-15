@@ -1,3 +1,7 @@
+When using `/help command`, the usage section may display something like this: `/command <arg1> [<arg2>]`
+- `arg1` is displayed between `<>`, it means that this argument is mandatory. You must not copy `<` or `>` in your command.
+- `arg2` is displayed between `[]`, it means that this argument is optional, you do not need to specify it if it's not necessary. You must not copy `[` or `]` in your command.
+
 | _**Category**_ | _**Name**_ | _**Description**_                                                    | _**Example**_                                               |
 | -------------- | ------------------ | ---------------------------------------------------------------------------- | ----------------------------------------------------------- |
 | **Utils**      |                    |                                                                              |                                                             |
