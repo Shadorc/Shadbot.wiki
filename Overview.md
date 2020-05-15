@@ -6,15 +6,15 @@
 
 
 ### 🎧 Listen to music
-YouTube, SoundCloud, Bandcamp, Vimeo, Twitch stream, and more!
+YouTube, SoundCloud, Bandcamp, Vimeo, Twitch stream, and more
 ### ⚙️ Fully customizable ([How to](https://github.com/Shadorc/Shadbot/wiki/Settings))
-Blacklisted commands, allowed channels, custom prefix, default volume
+Custom prefix, allowed channels, allowed roles, blacklisted commands and default volume
 ### 🎲 Play games and win coins
 Blackjack, Roulette, Russian Roulette, Dice, Rock-paper-scissors, Hangman, Trivia, Lottery
 ### 🎮 Compare your video games statistics with your friends
 Overwatch, Counter-Strike, Diablo III, Fortnite
 ### 🛠️ Easily manage your server
-Kick, ban, soft-ban, custom welcome of leave messages, auto-roles, prune messages, manage coins
+Kick, ban, soft-ban, automatic welcome and leave messages, automatic roles, prune messages, manage coins
 ### 🔞 Deactivatable NSFW commands
 Rule 34, Suicide Girls
 ### 🚀 And more ([Full list](https://github.com/Shadorc/Shadbot/wiki/Commands))
