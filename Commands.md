@@ -1,4 +1,5 @@
-When using `/help command`, the usage section may display something like this: `/command <arg1> [<arg2>]`
+When using `/help command`, the usage section may display something like this:  
+`/command <arg1> [<arg2>]`
 
 - `arg1` is displayed between `<>`, it means that this argument is mandatory. 
   * You must not copy `<` or `>` in your command.
