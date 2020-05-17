@@ -2,4 +2,5 @@
 [**Overview**](https://github.com/Shadorc/Shadbot/wiki/Overview)  
 [**Commands**](https://github.com/Shadorc/Shadbot/wiki/Commands)  
 [**Settings**](https://github.com/Shadorc/Shadbot/wiki/Settings)  
+[**Achievements**]([**Settings**](https://github.com/Shadorc/Shadbot/wiki/Achievements)  
 [**Build & Configure**](https://github.com/Shadorc/Shadbot/wiki/Build-&-Configure)
