@@ -12,7 +12,7 @@
 
 ---
 
-## prefix
+# prefix
 
 Manage the way to interact with Shadbot.  
 If you don't remember your prefix, you can use `/prefix`.
@@ -33,7 +33,7 @@ Prefix cannot contain more than 5 characters and cannot include spaces.
 
 ---
 
-## default_volume
+# default_volume
 
 Manage the default music's volume.
 
@@ -53,7 +53,7 @@ The minimum default volume possible is `1%` and the maximum default volume is `7
 
 ---
 
-## nsfw
+# nsfw
 
 Manage current channel's NSFW state.
 
@@ -67,7 +67,7 @@ You can change the current channel's NSFW state by executing `/setting nsfw <act
 
 ---
 
-## allowed_channels
+# allowed_channels
 
 Manage channels where Shadbot can send messages.
 
@@ -85,7 +85,7 @@ You can restrict Shadbot to one or several channels by executing `/setting allow
 
 ---
 
-## allowed_roles
+# allowed_roles
 
 Manage role(s) that can interact with Shadbot.
 
@@ -106,7 +106,7 @@ You can restrict Shadbot's interactions with one or several roles by executing `
 
 ---
 
-## blacklist
+# blacklist
 
 Manage commands that are not allowed in the server.
 
@@ -127,18 +127,18 @@ You can blacklist one or several commands by executing `/setting blacklist <acti
 
 ---
 
-## auto_messages
+# auto_messages
 
 TODO
 
 ---
 
-## auto_roles
+# auto_roles
 
 TODO
 
 ---
 
-## restricted_category
+# restricted_category
 
 TODO
