@@ -134,7 +134,7 @@ You can blacklist one or several commands by executing `/setting blacklist <acti
 Manage auto-message(s) on user join/leave.
 
 **Default**  
-By default, Shadbot will not send any automated messages.
+By default, Shadbot will not send any auto-messages.
 
 **Usage**  
 You can enable / disable auto-messages by executing `/setting auto_messages <action> <type> [<value>]`
@@ -157,7 +157,22 @@ When defining a `value` for `join_message` or `leave_message`, you can add some 
 
 # auto_roles
 
-TODO
+Manage auto assigned role(s).
+
+**Default**  
+By default, Shadbot will not assign any auto-role(s).
+
+**Restrictions**  
+Shadbot will not be able to add role(s) higher or at the same level in the role hierarchy than it.
+
+**Usage**  
+You can automatically attribute role(s) to new comers by executing `/setting auto_roles <action> <role(s)>`
+- `<action>` either `add` to add a role or `remove` to remove a role
+- `<role(s)>` is/are the role names
+
+**Example**  
+`/setting auto_roles add @newbie`  
+`/setting auto_roles remove @newbie`
 
 ---
 
