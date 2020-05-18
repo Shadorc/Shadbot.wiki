@@ -1,10 +1,10 @@
 When using `/help command`, the usage section may display something like this:  
 `/command <arg1> [<arg2>]`
 
-- `arg1` is displayed between `<>`, it means that this argument is mandatory. 
-  * You must not write `<` or `>` in your command.
-- `arg2` is displayed between `[]`, it means that this argument is optional, you do not need to specify it if it's not necessary. 
-  * You must not write `[` or `]` in your command.
+- `arg1` is displayed between `<>`, it means that this argument is mandatory.
+  - You must not write `<` or `>` in your command.
+- `arg2` is displayed between `[]`, it means that this argument is optional, you do not need to specify it if it's not necessary.
+  - You must not write `[` or `]` in your command.
 
 | _**Category**_ | _**Name**_       | _**Description**_                                                            | _**Example**_                                               |
 | -------------- | ---------------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------- |
@@ -28,6 +28,7 @@ When using `/help command`, the usage section may display something like this:
 |                | wallpaper        | Search for a [wallpaper](https://wallhaven.cc/)                              | /wallpaper elf                                              |
 |                | suicide_girls    | Show a random [SuicideGirls](https://www.suicidegirls.com/) image (**NSFW**) | /suicide_girls                                              |
 |                | rule34           | Search for [rule34](https://www.rule34.xxx/) image (**NSFW**)                | /rule_34 elf                                                |
+|                | xkcd             | Show a random [XKCD](https://xkcd.com/) comic                                | /xkcd                                                       |
 | **Games**      |                  |                                                                              |                                                             |
 |                | rps              | Rock-paper-scissors game                                                     | /rps rock                                                   |
 |                | hangman          | Hangman game                                                                 | /hangman hard                                               |
@@ -55,6 +56,7 @@ When using `/help command`, the usage section may display something like this:
 |                | playlist         | Display the current playlist                                                 | /playlist                                                   |
 |                | shuffle          | Shuffle the current playlist                                                 | /shuffle                                                    |
 |                | clear            | Clear the current playlist                                                   | /clear                                                      |
+|                | bass_boost       | Drop the bass                                                                | /bass_boost 150                                             |
 | **Game Stats** |                  |                                                                              |                                                             |
 |                | fortnite         | Show Fortnite stats                                                          | /fortnite pc Shadbot                                        |
 |                | diablo           | Show Diablo III stats                                                        | /diablo eu Shadbot#2230                                     |
@@ -68,6 +70,7 @@ When using `/help command`, the usage section may display something like this:
 |                | rolelist         | Show a list of users having a specific role                                  | /role_list @SomeRole                                        |
 |                | feedback         | Send me a feedback                                                           | /feedback Hey, I can read this!                             |
 |                | invite           | Show useful links & info                                                     | /invite                                                     |
+|                | achievements     | Show user achievements                                                       | /achievements @Shadbot                                      |
 | **Admin**      |                  |                                                                              |                                                             |
 |                | manage_coins     | Manage coins                                                                 | /manage_coins add 1500 @Shadbot                             |
 |                | prune            | Prune messages in a channel                                                  | /prune 5                                                    |
