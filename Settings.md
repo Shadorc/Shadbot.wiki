@@ -111,19 +111,21 @@ You can restrict Shadbot's interactions with one or several roles by executing `
 Manage commands that are not allowed in the server.
 
 **Default**  
-By default, all commands are allowed.
+By default, all commands and categories are allowed.
 
 **Restrictions**  
-It is not possible to blacklist the `/setting` command.
+It is not possible to blacklist the `/setting` command or the whole `admin` category.
 
 **Usage**  
-You can blacklist one or several commands by executing `/setting blacklist <action> <command(s)>`
+You can blacklist one or several commands by executing `/setting blacklist <action> <type> <name(s)>`
 
-- `<action>` is either `add` to add a command or `removeè to remove a command from the blacklist
-- `<command(s)>` is/are the command names
+- `<action>` is either `add` to add a command / category or `remove` to remove a command / category from the blacklist
+- `<type>` is either `command` to blacklist a command or `category` to blacklist a full category
+- `<name(s)>` is/are the command / category names
 
-**Example**
-`/setting blacklist add rule34 russian_roulette`
+**Example**  
+`/setting blacklist add command rule34 russian_roulette`  
+`/setting blacklist add category NSFW`
 
 ---
 
