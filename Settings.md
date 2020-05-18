@@ -21,7 +21,8 @@ If you don't remember your prefix, you can use `/prefix`.
 By default, Shadbot will react to messages starting with `/`.
 
 **Usage**  
-You can change this behavior by executing `/setting prefix <prefix>`
+You can change this behavior by executing  
+`/setting prefix <prefix>`
 
 - `<prefix>` is your new prefix.
 
@@ -41,7 +42,8 @@ Manage the default music's volume.
 By default, the volume is set to `10%`.
 
 **Usage**  
-You can change the default volume by executing `/setting default_volume <volume>`
+You can change the default volume by executing  
+`/setting default_volume <volume>`
 
 - `<volume>` is the new default volume.
 
@@ -58,7 +60,8 @@ The minimum default volume possible is `1%` and the maximum default volume is `7
 Manage current channel's NSFW state.
 
 **Usage**  
-You can change the current channel's NSFW state by executing `/setting nsfw <action>`
+You can change the current channel's NSFW state by executing  
+`/setting nsfw <action>`
 
 - `<action>` is either `toggle` to toggle the current state, `enable` to enable NSFW state or `disable` to disable NSFW state.
 
@@ -75,7 +78,8 @@ Manage channels where Shadbot can send messages.
 By default, all channels where Shadbot has the `View channel` permission are allowed.
 
 **Usage**  
-You can restrict Shadbot to one or several channels by executing `/setting allowed_channels <action> <#channel(s)>`
+You can restrict Shadbot to one or several channels by executing  
+`/setting allowed_channels <action> <#channel(s)>`
 
 - `<action>` is either `add` to add an allowed channel or `remove` to remove an allowed channel
 - `<#channel(s)>` is/are the channel name(s)
@@ -96,7 +100,8 @@ By default, all roles can interact with Shadbot.
 Server's owner and administrators will always be able to interact with Shadbot no matter this setting.
 
 **Usage**  
-You can restrict Shadbot's interactions with one or several roles by executing `/setting allowed_roles <action> <role(s)>`
+You can restrict Shadbot's interactions with one or several roles by executing  
+`/setting allowed_roles <action> <role(s)>`
 
 - `<action>` is either `add` to add an allowed role or `remove` to remove an allowed role
 - `<role(s)>` is/are the role names
@@ -117,7 +122,8 @@ By default, all commands and categories are allowed.
 It is not possible to blacklist the `/setting` command or the whole `admin` category.
 
 **Usage**  
-You can blacklist one or several commands by executing `/setting blacklist <action> <type> <name(s)>`
+You can blacklist one or several commands by executing  
+`/setting blacklist <action> <type> <name(s)>`
 
 - `<action>` is either `add` to add a command / category or `remove` to remove a command / category from the blacklist
 - `<type>` is either `command` to blacklist a command or `category` to blacklist a full category
@@ -137,7 +143,8 @@ Manage auto-message(s) on user join/leave.
 By default, Shadbot will not send any auto-messages.
 
 **Usage**  
-You can enable / disable auto-messages by executing `/setting auto_messages <action> <type> [<value>]`
+You can enable / disable auto-messages by executing  
+`/setting auto_messages <action> <type> [<value>]`
 - `<action>` is either `enable` to enable an auto-message or `disable` to disable an auto-message
 - `<type>` is either `join_message` to configure the message when a user joins, `leave_message` to configure the message when a user leaves or `channel` to configure the channel in which the messages are sent
 - `[<value>]` is the message to send when the `type` is `join_message` or `leave_message` or a #channel when the `type` is `channel`
@@ -166,7 +173,8 @@ By default, Shadbot will not assign any auto-role(s).
 Shadbot will not be able to add role(s) higher or at the same level in the role hierarchy than it.
 
 **Usage**  
-You can automatically attribute role(s) to new comers by executing `/setting auto_roles <action> <role(s)>`
+You can automatically attribute role(s) to new comers by executing  
+`/setting auto_roles <action> <role(s)>`
 - `<action>` either `add` to add a role or `remove` to remove a role
 - `<role(s)>` is/are the role names
 
@@ -184,7 +192,8 @@ Restrict categories to specific channels.
 By default, categories are not restricted to any channels.  
 
 **Usage**  
-You can restrict a command category to a channel by executing: `/setting restricted_categories <action> <category> <channel>`
+You can restrict a command category to a channel by executing:  
+`/setting restricted_categories <action> <category> <channel>`
 - `<action>` is either `add` to add or `remove` to remove a restricted category
 - `<category>` is the category name
 - `<channel>` is the channel name
