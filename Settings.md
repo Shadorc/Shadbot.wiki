@@ -131,7 +131,27 @@ You can blacklist one or several commands by executing `/setting blacklist <acti
 
 # auto_messages
 
-TODO
+Manage auto-message(s) on user join/leave.
+
+**Default**  
+By default, Shadbot will not send any automated messages.
+
+**Usage**  
+You can enable / disable auto-messages by executing `/setting auto_messages <action> <type> [<value>]`
+- `<action>` is either `enable` to enable an auto-message or `disable` to disable an auto-message
+- `<type>` is either `join_message` to configure the message when a user joins, `leave_message` to configure the message when a user leaves or `channel` to configure the channel in which the messages are sent
+- `[<value>]` is the message to send when the `type` is `join_message` or `leave_message` or a #channel when the `type` is `channel`
+
+**Formatting**  
+When defining a `value` for `join_message` or `leave_message`, you can add some variable that will be automatically formatted: 
+- {mention} - the mention of the user who joined/left
+- {username} - the username of the user who joined/left
+- {userId} - the id of the user who joined/left
+
+**Example**  
+`/setting auto_messages enable channel #welcome`  
+`/setting auto_messages enable join_message Hello {mention} 😄`  
+`/setting auto_messages disable leave_message`
 
 ---
 
