@@ -178,4 +178,16 @@ You can automatically attribute role(s) to new comers by executing `/setting aut
 
 # restricted_category
 
-TODO
+Restrict categories to specific channels.
+
+**Default**  
+By default, categories are not restricted to any channels.  
+
+**Usage**  
+You can restrict a command category to a channel by executing: `/setting restricted_categories <action> <category> <channel>`
+- `<action>` is either `add` to add or `remove` to remove a restricted category
+- `<category>` is the category name
+- `<channel>` is the channel name
+
+**Example**  
+`/setting restricted_categories add music #music`
