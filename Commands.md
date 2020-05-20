@@ -19,7 +19,6 @@ When using `/help command`, the usage section may display something like this:
 | **Fun**        |                  |                                                                                |                                                             |
 |                | chat             | Chat with an [A.I.](https://www.pandorabots.com/)                              | /chat Hello you!                                            |
 |                | this_day         | Show events that happened [on this day](https://www.onthisday.com/)            | /this_day                                                   |
-|                | leet             | Leetify a text                                                                 | /leet Hello you!                                            |
 |                | joke             | Show a random [joke](https://icanhazdadjoke.com/)                              | /joke                                                       |
 |                | dtc              | Show a random quote from [DansTonChat](https://danstonchat.com/)               | /dtc                                                        |
 | **Image**      |                  |                                                                                |                                                             |
