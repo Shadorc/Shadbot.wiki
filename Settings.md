@@ -8,7 +8,8 @@
 | blacklist           | Manage blacklisted commands.                   | [Link](#blacklist)           |
 | auto_messages       | Manage auto messages on user join/leave.       | [Link](#auto_messages)       |
 | auto_roles          | Manage auto assigned role(s).                  | [Link](#auto_roles)          |
-| restricted_category | Restrict categories to specific channels.      | [Link](#restricted_category) |
+| restricted_channels | Restrict commands to specific channels.        | [Link](#restricted_channels) |
+| restricted_roles    | Restrict commands to specific roles.           | [Link](#restricted_roles)    |
 
 ---
 
@@ -184,19 +185,40 @@ You can automatically attribute role(s) to new comers by executing
 
 ---
 
-# restricted_category
+# restricted_channels
 
-Restrict categories to specific channels.
+Restrict commands to specific channels.
 
 **Default**  
-By default, categories are not restricted to any channels.  
+By default, commands are not restricted to any channels.  
 
 **Usage**  
-You can restrict a command category to a channel by executing:  
-`/setting restricted_categories <action> <category> <channel>`
+You can restrict commands to a specific channel by executing:  
+`/setting restricted_channels <action> <type> <name> <channel>`
 - `<action>` is either `add` to add or `remove` to remove a restricted category
-- `<category>` is the category name
+- `<type>` is either `command` to restrict a single command or `category` to restrict a whole category
+- `<name>` is the command/category name
 - `<channel>` is the channel name
 
 **Example**  
-`/setting restricted_categories add music #music`
+`/setting restricted_channels add category music #music`  
+`/setting restricted_channels add command rule34 #nsfw`
+
+# restricted_roles
+
+Restrict commands to specific roles.
+
+**Default**  
+By default, commands are not restricted to any roles.  
+
+**Usage**  
+You can restrict commands to a specific roles by executing:  
+`/setting restricted_roles <action> <type> <name> <role>`
+- `<action>` is either `add` to add or `remove` to remove a restricted category
+- `<type>` is either `command` to restrict a single command or `category` to restrict a whole category
+- `<name>` is the command/category name
+- `<role>` is the role name to add/remove
+
+**Example**  
+`/setting restricted_roles add command play @admin`  
+`/setting restricted_roles add category music @dj`
