@@ -37,7 +37,7 @@ You can use a local or a remote database. In the second case, you will need to p
 
 # Sentry (optional)
 Shadbot uses [Sentry](https://sentry.io/welcome/) to report bugs.  
-To configure Sentry, you will need to fill the `SENTRY_DSN` field in the **credentials.properties** file and edit the property file located in **/src/main/resources/sentry.properties**.
+To use Sentry, you will need to fill the `SENTRY_DSN` field in the **credentials.properties** file. You can configure it in the ```Sentry.init(options -> ...)``` section in `Shadbot.java`.
 
 # Prometheus (optional)
 Shadbot uses [Prometheus](https://prometheus.io/) combined with [Grafana](https://grafana.com/) to keep track of what is happening. 
