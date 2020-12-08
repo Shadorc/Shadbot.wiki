@@ -1,4 +1,11 @@
-# Credentials
+# Directory structure
+At the end of the configuration, your directory should look like this  
+![Folder Strucure](https://i.imgur.com/mUoCuW4.png)
+
+## Texts
+The folder located [here](https://github.com/Shadorc/Shadbot/tree/master/texts) should be located in the same directory as the compiled `.jar`.
+
+## Credentials
 In order to use Shadbot, you will need to create a file named  **credentials.properties** located in the same directory as the compiled `.jar`.  
 This file contains all the credentials (secrets and API keys) that Shadbot may use. The example below shows the content of this file.  
 
