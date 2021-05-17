@@ -1,15 +1,18 @@
 # Directory structure
 At the end of the configuration, your directory should look like this  
-![Folder Strucure](https://i.imgur.com/mUoCuW4.png)
+![Folder Strucure](https://i.imgur.com/z2bhw1B.png)
 
 ## Credentials
-In order to use Shadbot, you will need to create a file named  **credentials.properties** located in the same directory as the compiled `.jar`.  
-This file contains all the credentials (secrets and API keys) that Shadbot may use. The example below shows the content of this file.  
+In order to use Shadbot, you will need to create a file named `credentials.properties` located in the same directory as the compiled `.jar`.  
+This file contains all the credentials (secrets and API keys) that Shadbot may use.  
+The only credential required for the bot to work is `DISCORD_TOKEN`, other credentials are optional.
 
-The only credential required for the bot to work is `DISCORD_TOKEN`, other credentials are optional. 
-<br>However, if a credential is not specified, the associated command/service may not work properly and will probably throw an exception.
+:warning: **WARNING**  
+If a credential is not specified, the associated command/service will not work properly and will error if used.
 
-In the list below, replace `...` with the corresponding value.  
+The example below shows the content of the `credentials.properties` file.  
+Replace `...` with the corresponding value.  
+
 > DISCORD_TOKEN=...  
 BLIZZARD_CLIENT_ID=...  
 BLIZZARD_CLIENT_SECRET=...  
@@ -40,16 +43,17 @@ DATABASE_PORT=...
 
 # Database
 Shadbot uses [MongoDB](https://www.mongodb.com/) to store data.  
-In order to run the bot, you will need to [install](https://docs.mongodb.com/manual/administration/install-community/) MongoDB Community Edition.  
-You can use a local or a remote database. In the second case, you will need to provide all the `DATABASE_*` values in the **credentials.properties** file.
+In order to run the bot, you need to [install](https://docs.mongodb.com/manual/administration/install-community/) MongoDB Community Edition.  
+You can use a local or a remote database. In the second case, you need to provide all the credentials starting with `DATABASE_`.
 
 # Sentry (optional)
 Shadbot uses [Sentry](https://sentry.io/welcome/) to report bugs.  
-To use Sentry, you will need to fill the `SENTRY_DSN` field in the **credentials.properties** file. You can configure it in the ```Sentry.init(options -> ...)``` section in `Shadbot.java`.
+To use Sentry, you need to set the `SENTRY_DSN` credential.  
+You can then configure it in the [Sentry Service](https://github.com/Shadorc/Shadbot/blob/master/src/main/java/com/shadorc/shadbot/service/SentryService.java#L29) class.
 
 # Prometheus (optional)
-Shadbot uses [Prometheus](https://prometheus.io/) combined with [Grafana](https://grafana.com/) to keep track of what is happening. 
-<br>This is really helpful to get statistics in real time and see if something is going wrong.
+Shadbot uses [Prometheus](https://prometheus.io/) combined with [Grafana](https://grafana.com/) to keep track of what is happening.  
+This is really helpful to get statistics in real time and see if something is going wrong.
 
 # Configuration
-You can also customize the bot by modifying the values inside this file: https://github.com/Shadorc/Shadbot/blob/master/src/main/resources/project.properties
+You can also customize the bot by modifying the [project.properties](https://github.com/Shadorc/Shadbot/blob/master/src/main/resources/project.properties) file.
