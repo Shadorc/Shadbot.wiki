@@ -1,43 +1,21 @@
-| _**Name**_          | _**Description**_                              | _**More explanations**_      |
-| ------------------- | ---------------------------------------------- | ---------------------------- |
-| prefix              | Manage Shadbot's prefix.                       | [Link](#prefix)              |
-| default_volume      | Manage music default volume.                   | [Link](#default_volume)      |
-| nsfw                | Manage current channel's NSFW state.           | [Link](#nsfw)                |
-| allowed_channels    | Manage channels allowed to Shadbot.            | [Link](#allowed_channels)    |
-| allowed_roles       | Manage role(s) that can interact with Shadbot. | [Link](#allowed_roles)       |
-| blacklist           | Manage blacklisted commands.                   | [Link](#blacklist)           |
-| auto_messages       | Manage auto messages on user join/leave.       | [Link](#auto_messages)       |
-| auto_roles          | Manage auto assigned role(s).                  | [Link](#auto_roles)          |
-| restricted_channels | Restrict commands to specific channels.        | [Link](#restricted_channels) |
-| restricted_roles    | Restrict commands to specific roles.           | [Link](#restricted_roles)    |
-
----
-
-# prefix
-
-Manage the way to interact with Shadbot.  
-If you don't remember your prefix, you can use `/prefix`.
-
-**Default**  
-By default, Shadbot will react to messages starting with `/`.
-
-**Usage**  
-You can change this behavior by executing  
-`/setting prefix <prefix>`
-
-- `<prefix>` is your new prefix.
-
-**Restrictions**  
-Prefix cannot contain more than 5 characters and cannot include spaces.
-
-**Example**  
-`/setting prefix !`
+| _**Name**_          | _**Description**_                               | _**More explanations**_      |
+| ------------------- | ----------------------------------------------- | ---------------------------- |
+| default_volume      | Manage music's default volume                   | [Link](#default_volume)      |
+| nsfw                | Manage current channel's NSFW state             | [Link](#nsfw)                |
+| allowed_channels    | Manage channel(s) in which Shadbot can interact | [Link](#allowed_channels)    |
+| allowed_roles       | Manage role(s) that can interact with Shadbot   | [Link](#allowed_roles)       |
+| blacklist           | Manage blacklisted command(s)                   | [Link](#blacklist)           |
+| auto_messages       | Manage auto-message(s) on user join/leave       | [Link](#auto_messages)       |
+| auto_roles          | Manage auto assigned role(s)                    | [Link](#auto_roles)          |
+| restricted_channels | Restrict commands to specific channels          | [Link](#restricted_channels) |
+| restricted_roles    | Restrict commands to specific roles             | [Link](#restricted_roles)    |
+| language            | Manage default server language                  | [Link](#language)            |
 
 ---
 
 # default_volume
 
-Manage the default music's volume.
+Manage music's default volume.
 
 **Default**  
 By default, the volume is set to `10%`.
@@ -73,17 +51,17 @@ You can change the current channel's NSFW state by executing
 
 # allowed_channels
 
-Manage channels where Shadbot can send messages.
+Manage channel(s) in which Shadbot can interact.
 
 **Default**  
-By default, all channels where Shadbot has the `View channel` permission are allowed.
+By default, all channels where Shadbot has the `View channel` and `Send message` permissions are allowed.
 
 **Usage**  
 You can restrict Shadbot to one or several channels by executing  
 `/setting allowed_channels <action> <#channel(s)>`
 
 - `<action>` is either `add` to add an allowed channel or `remove` to remove an allowed channel
-- `<#channel(s)>` is/are the channel name(s)
+- `<#channel(s)>` is/are the channel(s)
 
 **Example**  
 `/setting allowed_channels add #bot_room`
@@ -120,7 +98,7 @@ Manage commands that are not allowed in the server.
 By default, all commands and categories are allowed.
 
 **Restrictions**  
-It is not possible to blacklist the `/setting` command or the whole `admin` category.
+It is not possible to blacklist the `/setting` command or the whole `setting` category.
 
 **Usage**  
 You can blacklist one or several commands by executing  
@@ -128,7 +106,7 @@ You can blacklist one or several commands by executing
 
 - `<action>` is either `add` to add a command / category or `remove` to remove a command / category from the blacklist
 - `<type>` is either `command` to blacklist a command or `category` to blacklist a full category
-- `<name(s)>` is/are the command / category names
+- `<name(s)>` is/are the command/category names
 
 **Example**  
 `/setting blacklist add command rule34 russian_roulette`  
@@ -168,7 +146,7 @@ When defining a `value` for `join_message` or `leave_message`, you can add some 
 Manage auto assigned role(s).
 
 **Default**  
-By default, Shadbot will not assign any auto-role(s).
+By default, Shadbot will not assign any role automatically.
 
 **Restrictions**  
 Shadbot will not be able to add role(s) higher or at the same level in the role hierarchy than it.
@@ -204,6 +182,8 @@ You can restrict commands to a specific channel by executing:
 `/setting restricted_channels add category music #music`  
 `/setting restricted_channels add command rule34 #nsfw`
 
+---
+
 # restricted_roles
 
 Restrict commands to specific roles.
@@ -222,3 +202,20 @@ You can restrict commands to a specific roles by executing:
 **Example**  
 `/setting restricted_roles add command play @admin`  
 `/setting restricted_roles add category music @dj`
+
+---
+
+# language
+
+Manage default server language.
+
+**Default**  
+By default, Shadbot will send messages in english.  
+
+**Usage**  
+You can change default language by executing:
+`/setting language <language>`  
+- `<language>` is either `french` or `english`
+
+**Example**  
+`/setting language french`
