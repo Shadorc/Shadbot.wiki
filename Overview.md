@@ -2,7 +2,7 @@
 
 - **Multilingual: English & French**
 - Slash commands
-- [Support Server](https://discord.gg/CKnV4ff)
+- Support Server
 - Uptime: 24/7
 - Regular updates
 
